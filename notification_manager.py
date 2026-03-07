@@ -13,6 +13,6 @@ class NotificationManager:
         message = self.client.messages.create(
             from_=f"whatsapp:{os.getenv("TWILIO_NUMBER")}",
             to=f"whatsapp:{os.getenv("MY_NUMBER")}",
-            body="Join Earth's mightiest heroes. Like Kevin Bacon.",
+            body=message_body,
         )
         print(message.body)
